@@ -1,0 +1,49 @@
+{
+ "heart_rules": {
+  "src": "게임 자료 예시"
+ },
+ "npcs": [
+  {
+   "id": "마린",
+   "name": "마린",
+   "age": 24,
+   "birthday": {
+    "season": "summer",
+    "season_ko": "여름",
+    "day": 26
+   },
+   "job": "낚시 가게 주인",
+   "household": "타로·마린 남매",
+   "lives_in": "해변 (타로의 식당은 마을)",
+   "romanceable": true,
+   "loved_gifts": [
+    "참치",
+    "방어",
+    "연어",
+    "무지개송어",
+    "황금 잉어"
+   ],
+   "liked_gifts": [
+    "고등어",
+    "잉어",
+    "송어",
+    "문어",
+    "오징어",
+    "산천어",
+    "쏘가리",
+    "고급 미끼",
+    "운석 구이"
+   ],
+   "disliked_gifts": [
+    "양배추",
+    "배추"
+   ],
+   "hated_gifts": [
+    "복어"
+   ],
+   "src": {
+    "profile": "게임 자료 예시"
+   }
+  }
+ ]
+}

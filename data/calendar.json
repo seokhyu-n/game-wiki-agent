@@ -1,0 +1,14 @@
+{
+ "events": [
+  {
+   "season": "summer",
+   "season_ko": "여름",
+   "day": 26,
+   "type": "birthday",
+   "name": "마린 생일",
+   "npc": "마린",
+   "src": "게임 자료 예시"
+  }
+ ],
+ "weekly": []
+}

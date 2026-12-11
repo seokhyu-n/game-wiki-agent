@@ -1,0 +1,7 @@
+# 기본 (실습 05 · 06) — 비용 없음
+mcp>=1.26,<2
+uvicorn
+httpx
+python-dotenv
+numpy
+fastembed          # 문서 검색 임베딩(내 PC에서 도는 작은 모델, 무료)

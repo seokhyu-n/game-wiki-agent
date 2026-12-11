@@ -1,0 +1,16 @@
+{
+ "regions": [
+  {
+   "name": "해변",
+   "game_id": "beach",
+   "size_tiles": {
+    "w": 70,
+    "h": 40
+   },
+   "residents": [
+    "마린"
+   ],
+   "src": "게임 자료 예시"
+  }
+ ]
+}

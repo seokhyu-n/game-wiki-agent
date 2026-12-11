@@ -1,0 +1,52 @@
+{
+ "items": [
+  {
+   "id": "mackerel",
+   "name": "고등어",
+   "icon": "🐟",
+   "sell": 40,
+   "buy": null,
+   "category": "fish",
+   "kind": "fish",
+   "src": "게임 자료 예시",
+   "fish": {
+    "seasons": [
+     "spring",
+     "summer",
+     "autumn"
+    ],
+    "location": "바다",
+    "rarity": 2,
+    "src": "게임 자료 예시"
+   }
+  },
+  {
+   "id": "potato",
+   "name": "감자",
+   "icon": "🥔",
+   "sell": 75,
+   "buy": null,
+   "category": "farm",
+   "kind": null,
+   "src": "게임 자료 예시"
+  },
+  {
+   "id": "salmon",
+   "name": "연어",
+   "icon": "🐠",
+   "sell": 65,
+   "buy": null,
+   "category": "fish",
+   "kind": "fish",
+   "src": "게임 자료 예시",
+   "fish": {
+    "seasons": [
+     "autumn"
+    ],
+    "location": "강",
+    "rarity": 3,
+    "src": "게임 자료 예시"
+   }
+  }
+ ]
+}

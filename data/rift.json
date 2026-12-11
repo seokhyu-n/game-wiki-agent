@@ -1,0 +1,51 @@
+{
+ "big_rift": {
+  "floors": 20,
+  "zone_length": 20,
+  "src": "게임 자료 예시"
+ },
+ "zones": [
+  {
+   "zone": 1,
+   "floors": "1~20",
+   "name": "얕은 균열",
+   "darkness": "밝음",
+   "ores": [
+    "copperOre"
+   ],
+   "monsters": [
+    {
+     "name": "동굴 쥐",
+     "hp": 10,
+     "attack": 3
+    },
+    {
+     "name": "박쥐 무리",
+     "hp": 16,
+     "attack": 4
+    },
+    {
+     "name": "독거미",
+     "hp": 22,
+     "attack": 5
+    },
+    {
+     "name": "동굴 도깨비",
+     "hp": 30,
+     "attack": 6
+    },
+    {
+     "name": "깊은 곳의 수호자",
+     "hp": 40,
+     "attack": 7
+    }
+   ],
+   "boss": {
+    "floor": 20,
+    "name": "균열의 파수꾼"
+   },
+   "small_rift_unlocked": null,
+   "src": "게임 자료 예시"
+  }
+ ]
+}

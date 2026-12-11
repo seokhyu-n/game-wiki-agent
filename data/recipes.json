@@ -1,0 +1,25 @@
+{
+ "recipes": [
+  {
+   "id": "momsMeal",
+   "name": "엄마의 집밥",
+   "ingredients": [
+    {
+     "id": "potato",
+     "name": "감자",
+     "qty": 1
+    },
+    {
+     "id": "carrot",
+     "name": "당근",
+     "qty": 1
+    },
+    {
+     "id": "rice",
+     "name": "쌀",
+     "qty": 1
+    }
+   ]
+  }
+ ]
+}
